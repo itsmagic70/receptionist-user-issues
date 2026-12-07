@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest a capability or change for hai.today
+title: "[Feature] "
+labels: ["type:feature", "status:needs-info"]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: What problem does this solve? }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: What would you like to happen? }
+    validations: { required: true }
