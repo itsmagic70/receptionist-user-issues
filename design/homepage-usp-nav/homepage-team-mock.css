@@ -27,3 +27,7 @@
 .usp-copy b{display:block;font-size:14.5px;font-weight:800;color:#172152;margin-bottom:2px}
 .usp-chev{flex:none;font-size:24px;line-height:1;color:#1c3fd6;font-weight:700}
 @media(max-width:650px){.usp-links{grid-template-columns:1fr}}
+/* Pim 9 Dec: quotes aligned to bottom, +2px, italic not bold */
+.team-quotes .person-card{display:flex;flex-direction:column}
+.team-quotes .person-card p{margin-top:auto;padding-top:12px;font-size:13px;font-weight:450;font-style:italic;line-height:1.45}
+@media(max-width:650px){.team-quotes .person-card p{font-size:13px}}
