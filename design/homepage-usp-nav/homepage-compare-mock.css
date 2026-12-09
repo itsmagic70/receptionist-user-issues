@@ -1,0 +1,24 @@
+.cmp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#compare .compare-table.cmp-scroll{overflow-x:scroll;position:relative;scrollbar-width:auto;scrollbar-color:#1c3fd6 #e4e8ef;padding-bottom:2px}
+#compare .cmp-scroll::-webkit-scrollbar{height:10px;-webkit-appearance:none;display:block}
+#compare .cmp-scroll::-webkit-scrollbar-track{background:#e4e8ef;border-radius:99px}
+#compare .cmp-scroll::-webkit-scrollbar-thumb{background:#1c3fd6;border-radius:99px}
+#compare .cmp-scroll:focus-visible{outline:3px solid #1c3fd6;outline-offset:2px}
+#compare .compare-table table{border-collapse:separate;border-spacing:0}
+#compare .compare-table th,#compare .compare-table td{background:#fff}
+/* frozen columns */
+#compare .cmp-corner,#compare .cmp-label{position:sticky;left:0;z-index:3;background:#fff}
+#compare thead .cmp-corner{background:transparent}
+#compare tbody .cmp-label{font-size:10px !important;font-weight:600;color:#59647f;white-space:nowrap}
+#compare thead th.cmp-ours,#compare tbody td.cmp-ours{position:sticky;left:var(--cmp-label-w,96px);z-index:3;box-shadow:6px 0 8px -6px rgba(10,20,60,.35)}
+#compare thead th.cmp-ours{background:#f6df57 !important;color:#172152 !important}
+#compare tbody td.cmp-ours{background:#fff5bd !important}
+#compare .cmp-check{color:#14532d;font-weight:900}
+#compare .cmp-note{display:block;font-size:9px;font-weight:600;color:#3d4868;margin-top:2px}
+#compare .cmp-cta-row td{padding-top:12px;padding-bottom:12px}
+#compare .cmp-btn{padding:10px 16px;font-size:12px}
+#compare .cmp-ghost{background:transparent;border:1.5px solid #1c3fd6;color:#102cad;padding:9px 12px;font-size:11px;white-space:normal;text-align:center;line-height:1.2;max-width:120px}
+#compare thead th.cmp-comp{background:#19265e !important;color:#fff !important}
+#compare thead .cmp-corner{background:#fff !important;border-bottom:1px solid var(--line)}
+.cmp-scrollbar-hint{height:8px;margin:8px 2px 0;background:#e4e8ef;border-radius:99px;overflow:hidden}
+.cmp-scrollbar-hint i{display:block;height:100%;background:#1c3fd6;border-radius:99px}
