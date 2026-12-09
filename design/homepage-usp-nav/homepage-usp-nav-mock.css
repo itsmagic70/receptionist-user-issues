@@ -43,3 +43,36 @@
 .site-top{background:#1c3fd6}
 .site-top>.topbar{width:100%;padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
 @media(max-width:650px){.site-top>.topbar{padding-left:16px;padding-right:16px}}
+
+/* Pim 9 Dec: mobile top bar = hamburger left, logo centered, Start free right */
+@media(max-width:650px){
+  .site-top>.topbar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:8px}
+  .site-top>.topbar>.brand{grid-column:2}
+  .site-top>.topbar>.nav{grid-column:3}
+  .site-top>.topbar>.nav-burger{justify-self:start;margin-left:0}
+  .site-top>.topbar>.brand{justify-self:center}
+  .site-top>.topbar>.nav{justify-self:end}
+}
+/* Pim 9 Dec: USP smaller so each USP fits on one line; mobile carousel balances the pause-control space on both sides */
+@media(max-width:650px){
+  .usp-strip{padding:0 40px}
+  .usp-item{font-size:12px;white-space:nowrap}
+}
+/* mobile carousel: reserve 36px on the right for the pause control, 8px on the left, keep slides centred */
+@media(max-width:650px){
+  .usp-strip{padding:0 36px 0 8px}
+  .usp-track{justify-content:center}
+  .usp-item{justify-content:center}
+}
+/* USP full text on desktop, shortened on mobile */
+.usp-mobile{display:none}
+@media(max-width:650px){.usp-full{display:none}.usp-mobile{display:inline}}
+@media(max-width:650px){.usp-item,.usp-item.is-active{font-size:12px}}
+
+/* mobile top bar below 400px: keep the centered logo clear of the Start free pill */
+@media(max-width:399px){
+  .site-top>.topbar{padding-left:10px;padding-right:10px;column-gap:6px}
+  .site-top>.topbar>.brand{font-size:13px;gap:5px}
+  .site-top>.topbar>.brand .brand-img{width:15px;height:17px}
+  .site-top>.topbar .nav .btn-yellow{padding-left:12px;padding-right:12px}
+}
