@@ -26,3 +26,11 @@ Notes: bold key words in the USPs ("Volume pricing", "Start free", "Contacts, ca
 | `current-compare-mobile.png` | Current live homepage compare table at 390 px |
 
 The domain suffixes on masked competitor names in the compare mockups are illustrative and must be checked per competitor.
+
+## "Who's behind it" section (added)
+| File | Shows |
+|---|---|
+| `mockup-homepage-team-mobile.png` | 390 px: two quote cards in one row (photo placeholders), demo card full width below with a play button that links to the main player, USP blocks with big green checks and a chevron |
+| `mockup-homepage-team-360.png`, `mockup-homepage-team-320.png` | Same at 360 px and 320 px |
+| `mockup-homepage-team-desktop.png` | Desktop (demo card full width under the two quote cards in this mockup; desktop layout is a proposal) |
+| `current-team-mobile.png` | Current live section at 390 px: three squeezed columns |
