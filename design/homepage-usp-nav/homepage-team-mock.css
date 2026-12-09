@@ -1,0 +1,29 @@
+.team-stack{display:flex !important;flex-direction:column;gap:13px}
+.team-quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.team-quotes .person-card{min-height:0}
+.team-stack .listen-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;min-height:0}
+.team-stack .listen-card .listen-bottom{margin:0}
+.play-link{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.avatar-photo-ph{background:#e9edf5 !important;color:#1c3fd6 !important;border:2px dashed #1c3fd6;box-shadow:none;flex-direction:column;line-height:1}
+.avatar-photo-ph small{font-size:6.5px;font-weight:700;text-align:center;margin-top:2px}
+@media(max-width:650px){
+  .team-quotes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .team-quotes .person-card{padding:14px 12px;text-align:center}
+  .team-quotes .person-top{flex-direction:column;align-items:center;gap:8px;text-align:center}
+  .team-quotes .person-top .avatar{width:64px;height:64px}
+  .team-quotes .person-name{font-size:14px}
+  .team-quotes .person-role{font-size:11px;line-height:1.35}
+  .team-quotes .person-card p{font-size:12.5px;line-height:1.45}
+  .team-stack .listen-card{grid-template-columns:1fr auto;gap:10px}
+  .team-stack .listen-card .live{grid-column:1 / -1}
+}
+/* USP links */
+.usp-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.usp-link{display:flex;align-items:center;gap:12px;background:#edf2ff;border:1px solid #d6e0ff;border-radius:12px;padding:14px;color:var(--ink);text-decoration:none;transition:box-shadow .15s,border-color .15s}
+.usp-link:hover{border-color:#1c3fd6;box-shadow:0 4px 14px rgba(28,63,214,.14)}
+.usp-link:focus-visible{outline:3px solid #1c3fd6;outline-offset:2px}
+.usp-big-check{flex:none;width:36px;height:36px;border-radius:50%;background:#dcfce7;color:#166534;display:inline-flex;align-items:center;justify-content:center}
+.usp-copy{flex:1;min-width:0;font-size:12px;color:#3d4868;line-height:1.35}
+.usp-copy b{display:block;font-size:14.5px;font-weight:800;color:#172152;margin-bottom:2px}
+.usp-chev{flex:none;font-size:24px;line-height:1;color:#1c3fd6;font-weight:700}
+@media(max-width:650px){.usp-links{grid-template-columns:1fr}}
