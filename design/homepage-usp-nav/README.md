@@ -16,3 +16,13 @@ Mockups for the homepage tickets. They were made by rendering the **live homepag
 `*-mock.css`: the CSS injected to make the mockups. Reference only.
 
 Notes: bold key words in the USPs ("Volume pricing", "Start free", "Contacts, calendar") are proposals for Pim to confirm. The founder photo is to be supplied by the owner.
+
+## Compare table (added)
+| File | Shows |
+|---|---|
+| `mockup-homepage-compare-mobile.png` | 390 px: blank corner cell, strong-yellow our header, frozen label + our column, masked competitor header, green checks, new button row, visible scrollbar indicator |
+| `mockup-homepage-compare-mobile-scrolled.png` | Same at 390 px, scrolled sideways: label and our column stay frozen |
+| `mockup-homepage-compare-desktop.png` | Desktop |
+| `current-compare-mobile.png` | Current live homepage compare table at 390 px |
+
+The domain suffixes on masked competitor names in the compare mockups are illustrative and must be checked per competitor.
